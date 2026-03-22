@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RWD Demo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Meie+Script&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/logo.png" alt="Logo RWD">
+    </div>
+
+    <nav>
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">☰</label>
+
+        <ul class="menu">
+            <li><a href="#">Strona główna</a></li>
+            <li><a href="#">O nas</a></li>
+            <li><a href="#">Oferta</a></li>
+            <li><a href="#">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1 class="title desktop">Widok responsywny</h1>
+    <h1 class="title medium">Widok dla średnich ekranów (768-992px)</h1>
+    <h1 class="title tablet">Widok dla tabletów (576-768px)</h1>
+    <h1 class="title mobile">Widok dla telefonów (&lt;576px)</h1>
+
+    <section class="container">
+
+        <!--Element 1-->
+        <div class="card">
+            <h2>Element 1</h2>
+            <p>
+                W dzisiejszym świecie nie tylko komputery wyświetlają strony internetowe.
+                Wiele różnych urządzeń ma ekrany o różnych wymiarach.
+                Wyzwanie to stworzenie strony, która działa wszędzie.
+            </p>
+            <button>Dowiedz się więcej</button>
+        </div>
+
+        <!--Element 2-->
+        <div class="card">
+            <h2>Element 2</h2>
+            <div class="gallery">
+                <img src="images/kot1.jpg">
+                <img src="images/kot2.jpg">
+                <img src="images/kot3.jpg">
+                <img src="images/kot4.jpg">
+            </div>
+        </div>
+
+        <!--Element 3-->
+        <div class="card">
+            <h2>Element 3</h2>
+            <p>
+                RWD to podejście do projektowania stron internetowych,
+                które sprawia, że działają dobrze na wszystkich urządzeniach.
+            </p>
+            <button>Sprawdź przykłady</button>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    © 2026 Anna Łobejko
+</footer>
+
+</body>
+</html>

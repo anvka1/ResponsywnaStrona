@@ -1,0 +1,221 @@
+body {
+    margin: 0;
+    font-family: 'Roboto Mono', monospace;
+    background: #FFF7EC;
+}
+
+/*nagłówek*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #F2EEE8;
+    position: relative;
+}
+
+.logo img {
+    height: 100px;
+    object-fit: contain;
+}
+
+/*menu*/
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #4E0A0B;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #9DAD71;
+    text-decoration: underline;
+}
+
+/*hamburger*/
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/*ukryty chechbox przy menu*/
+#menu-toggle {
+    display: none;
+}
+
+/*main*/
+main {
+    padding: 20px;
+}
+
+/*responsywny napis*/
+.title {
+    display: none;
+    font-family: 'Meie Script', cursive;
+}
+
+/*domyślny widok*/
+.desktop {
+    display: block;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+/*karty*/
+.card {
+    background: #FBD9CD;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/*guziki*/
+button {
+    background: #4E0A0B;
+    color: #F2EEE8;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #9DAD71;
+}
+
+/*galeria*/
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/*stopka*/
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #4E0A0B;
+    color: #F2EEE8;
+}
+
+/*RESPONSYWNOŚĆ*/
+
+/*średnie(768–992)*/
+@media (max-width: 992px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .medium {
+        display: block;
+    }
+}
+
+/*tablet(<=768)*/
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    /*menu ukryte(hamburger)*/
+    .menu {
+        display: none;
+        flex-direction: column;
+        background: #F2EEE8;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    #menu-toggle:checked + .hamburger + .menu {
+        display: flex;
+    }
+
+    .logo img {
+        height: 50px;
+    }
+
+    .medium {
+        display: none;
+    }
+
+    .tablet {
+        display: block;
+    }
+}
+
+/*telefon(<576)*/
+@media (max-width: 576px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    .logo img {
+        height: 35px;
+    }
+
+    .tablet {
+        display: none;
+    }
+
+    .mobile {
+        display: block;
+    }
+}
